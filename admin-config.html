@@ -1,0 +1,19 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "animals"
+    label: "Prehistoric Animals"
+    folder: "_content/animals"
+    create: true
+    fields:
+      - {label: "Animal Name", name: "title", widget: "string"}
+      - {label: "Scientific Meaning", name: "meaning", widget: "string"}
+      - {label: "Diet", name: "diet", widget: "select", options: ["Carnivore", "Herbivore", "Omnivore"]}
+      - {label: "Period", name: "period", widget: "select", options: ["Triassic", "Jurassic", "Cretaceous", "Neogene/Quaternary"]}
+      - {label: "Cover Photo", name: "image", widget: "image"}
+      - {label: "Full Description", name: "body", widget: "markdown"}
